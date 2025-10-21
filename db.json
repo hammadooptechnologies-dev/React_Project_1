@@ -1,0 +1,112 @@
+{
+  "services": [
+      {
+    "category": "Energy Efficiency Solutions",
+    "slug": "energy-efficiency-solutions",
+    "services": [
+      {
+        "name": "Solar Panel Installation",
+        "slug": "solar-panel-installation",
+        "desc": "Harness solar energy to reduce power costs at your station.",
+        "price": 2500
+      },
+      {
+        "name": "LED Lighting Upgrade",
+        "slug": "led-lighting-upgrade",
+        "desc": "Energy-efficient lighting to lower electricity usage.",
+        "price": 900
+      },
+      {
+        "name": "Energy Audits",
+        "slug": "energy-audits",
+        "desc": "Detailed analysis to optimize your energy consumption.",
+        "price": 750
+      },
+      {
+        "name": "Power Backup Systems",
+        "slug": "power-backup-systems",
+        "desc": "Installation of inverters and UPS for uninterrupted operations.",
+        "price": 1200
+      },
+      {
+        "name": "Smart Energy Management",
+        "slug": "smart-energy-management",
+        "desc": "Automated systems to monitor and control energy use.",
+        "price": 1350
+      }
+    ]
+  },
+  {
+    "category": "Customer Experience Enhancements",
+    "slug": "customer-experience-enhancements",
+    "services": [
+      {
+        "name": "Loyalty Program Setup",
+        "slug": "loyalty-program-setup",
+        "desc": "Implement rewards programs to increase customer retention.",
+        "price": 950
+      },
+      {
+        "name": "Digital Signage",
+        "slug": "digital-signage",
+        "desc": "Install digital displays for promotions and branding.",
+        "price": 800
+      },
+      {
+        "name": "Customer Feedback Kiosks",
+        "slug": "customer-feedback-kiosks",
+        "desc": "Interactive kiosks for gathering real-time feedback.",
+        "price": 1100
+      },
+      {
+        "name": "Wi-Fi Installation",
+        "slug": "wifi-installation",
+        "desc": "Provide free Wi-Fi access to enhance customer satisfaction.",
+        "price": 650
+      },
+      {
+        "name": "Drive-Thru Systems",
+        "slug": "drive-thru-systems",
+        "desc": "Setup for convenient fuel and food ordering experiences.",
+        "price": 1800
+      }
+    ]
+  },
+  {
+    "category": "Construction & Infrastructure",
+    "slug": "construction-infrastructure",
+    "services": [
+      {
+        "name": "Canopy Construction",
+        "slug": "canopy-construction",
+        "desc": "Design and build durable fuel station canopies.",
+        "price": 3200
+      },
+      {
+        "name": "Site Paving",
+        "slug": "site-paving",
+        "desc": "High-quality asphalt or concrete paving for station grounds.",
+        "price": 2700
+      },
+      {
+        "name": "Office Building Setup",
+        "slug": "office-building-setup",
+        "desc": "Construction of modern offices for station management.",
+        "price": 4000
+      },
+      {
+        "name": "Drainage Systems",
+        "slug": "drainage-systems",
+        "desc": "Effective drainage setup to prevent flooding.",
+        "price": 1600
+      },
+      {
+        "name": "Signage and Branding Structures",
+        "slug": "signage-branding-structures",
+        "desc": "Fabrication of branded signboards and totems.",
+        "price": 1400
+      }
+    ]
+  }
+]
+}
